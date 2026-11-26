@@ -1,0 +1,3 @@
+ok - a cleanly returned pool slot is destroyed to reclaim its disk
+ok - a destroy that skips a dirty or unmerged slot only warns, never fails teardown
+ok - config/keep-pool-slots opts a home out of destroying returned pool slots
