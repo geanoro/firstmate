@@ -1,0 +1,3 @@
+ok - an opted-in destroy that skips a dirty or unmerged slot only warns, never fails teardown
+ok - an unconfigured home never destroys a returned pool slot (opt-in required)
+rc=0
