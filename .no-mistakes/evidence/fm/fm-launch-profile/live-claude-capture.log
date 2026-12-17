@@ -1,0 +1,2 @@
+ok - Claude Code 2.1.351 (Claude Code): config/crew-launch-profile's flags still fire busy/turn-ended hooks through --settings under --setting-sources '', and leave the request carrying exactly the --tools list
+exit 0

@@ -1,0 +1,12 @@
+ok - an absent config/crew-launch-profile leaves a Claude launch unchanged
+ok - Claude ship and scout launches carry the configured launch profile and its own settings file
+ok - config/crew-launch-profile with no tools refuses before any launch
+ok - an active config/crew-launch-profile refuses a non-claude harness
+ok - an active config/crew-launch-profile refuses a raw launch command
+ok - config/crew-launch-profile does not apply to a secondmate's own agent
+ok - config/crew-launch-profile-plugin-dir and -system-prompt both reach the launch without losing the task-channel statement
+ok - config/crew-launch-profile-plugin-dir validates its path before any launch
+ok - config/crew-launch-profile and config/crew-exclude-tools reach the same Claude launch together
+ok - hiding ToolSearch with no strict, empty MCP config refuses before any launch
+ok - hiding ToolSearch together with an active, strict launch profile succeeds
+exit 0
